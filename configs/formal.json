@@ -1,0 +1,17 @@
+{
+  "population_size": 200,
+  "generations": 200,
+  "reference_divisions": 18,
+  "crossover_scale": 0.9,
+  "mutation_scale": 0.05,
+  "crossover_decay": 0.001,
+  "mutation_decay": 0.001,
+  "elite_eta_max": 0.2,
+  "elite_eta_min": 0.1,
+  "elite_parent_eligible": true,
+  "repair_attempts": 80,
+  "initialization_attempts": 4000,
+  "extra_edge_probability": 0.12,
+  "evaluation_budget": 40000,
+  "mode": "proposed"
+}

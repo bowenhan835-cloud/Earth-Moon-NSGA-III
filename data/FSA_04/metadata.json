@@ -1,0 +1,164 @@
+{
+  "state_id": "FSA_04",
+  "distance_file": "distance.csv",
+  "visibility_file": "visibility.csv",
+  "default_links_file": "default_links.csv",
+  "distance_unit": "m",
+  "max_degree": 4,
+  "nodes": [
+    {
+      "id": "MEOSeed11",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed12",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed13",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed14",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed15",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed16",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed17",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed18",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed21",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed22",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed23",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed24",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed25",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed26",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed27",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed28",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed31",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed32",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed33",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed34",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed35",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed36",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed37",
+      "group": "earth"
+    },
+    {
+      "id": "MEOSeed38",
+      "group": "earth"
+    },
+    {
+      "id": "GEO25",
+      "group": "earth"
+    },
+    {
+      "id": "GEO26",
+      "group": "earth"
+    },
+    {
+      "id": "GEO27",
+      "group": "earth"
+    },
+    {
+      "id": "IGSO28",
+      "group": "earth"
+    },
+    {
+      "id": "IGSO29",
+      "group": "earth"
+    },
+    {
+      "id": "IGSO30",
+      "group": "earth"
+    },
+    {
+      "id": "Moon31",
+      "group": "lunar"
+    },
+    {
+      "id": "Moon32",
+      "group": "lunar"
+    },
+    {
+      "id": "Moon33",
+      "group": "lunar"
+    },
+    {
+      "id": "Moon34",
+      "group": "lunar"
+    },
+    {
+      "id": "Moon35",
+      "group": "lunar"
+    },
+    {
+      "id": "Moon36",
+      "group": "lunar"
+    },
+    {
+      "id": "Moon37",
+      "group": "lunar"
+    },
+    {
+      "id": "Moon38",
+      "group": "lunar"
+    }
+  ],
+  "utc": "2023-08-07 11:58:00.000",
+  "seconds_after_start": 28680
+}
