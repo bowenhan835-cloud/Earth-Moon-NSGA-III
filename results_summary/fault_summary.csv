@@ -1,0 +1,17 @@
+﻿case,method,phase,n,runtime,mean_delay,coverage_min
+GEO25_GEO26_double,nsgacme_tuned_d001,no_fault_control,9,31.254312866669757,1.3386765462705794,100.0
+GEO25_GEO26_double,nsgacme_tuned_d001,fault_reoptimization,9,30.547373788887246,1.3368984752340733,100.0
+GEO25_GEO26_double,standard,no_fault_control,9,43.48899115555428,1.3395401534152291,100.0
+GEO25_GEO26_double,standard,fault_reoptimization,9,109.34312096666771,1.3392947852798385,100.0
+GEO26_GEO27_double,nsgacme_tuned_d001,no_fault_control,9,28.506290600001293,1.340944733567408,100.0
+GEO26_GEO27_double,nsgacme_tuned_d001,fault_reoptimization,9,27.70816006667964,1.336912393936322,100.0
+GEO26_GEO27_double,standard,no_fault_control,9,39.871921600010765,1.3377535370608975,100.0
+GEO26_GEO27_double,standard,fault_reoptimization,9,38.52067758888006,1.33825252649213,100.0
+GEO26_single,nsgacme_tuned_d001,no_fault_control,9,31.781611244439976,1.3403411263605562,100.0
+GEO26_single,nsgacme_tuned_d001,fault_reoptimization,9,31.183522877774926,1.3396837114614473,100.0
+GEO26_single,standard,no_fault_control,9,44.19348079999812,1.3410056097238936,100.0
+GEO26_single,standard,fault_reoptimization,9,43.3182608888892,1.336545355167467,100.0
+GEO27_single,nsgacme_tuned_d001,no_fault_control,9,34.42808098889267,1.3394275381922802,100.0
+GEO27_single,nsgacme_tuned_d001,fault_reoptimization,9,33.697687566668414,1.3394989167995202,100.0
+GEO27_single,standard,no_fault_control,9,47.91265477778183,1.3411791462813127,100.0
+GEO27_single,standard,fault_reoptimization,9,48.16025959999792,1.3351504425561385,100.0
